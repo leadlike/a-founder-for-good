@@ -1,6 +1,7 @@
-# Lead Like a Founder — For Free
+# Lead Like a Founder — For Good
 
-> Launch a tech venture without paying for subscriptions: servers, AI, databases, hosting, domains.
+> Build like a founder, spend like a student.
+> Servers, AI, databases, hosting and domains that cost nothing, some of them for good.
 > One rule: **only pay for what you can't build yourself.**
 
 **Last checked: December 2026.** Free tiers change often, and without notice.
